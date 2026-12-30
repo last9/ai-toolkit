@@ -1,4 +1,12 @@
-# Last9 AI Toolkit
+# Last9 AI Toolkit (Deprecated)
+
+> **Deprecated:** `last9/ai-toolkit` has been retired. All public Last9 Agent Skills now live in [`last9/last9-mcp-server`](https://github.com/last9/last9-mcp-server):
+>
+> ```shell
+> npx skills add last9/last9-mcp-server
+> ```
+>
+> Every skill from this repository moved to `last9/last9-mcp-server/skills/`: `go-agent-install`, `last9-api`, `last9-cloudwatch`, `last9-emit-telemetry` (with its `scripts/last9-emit-telemetry.sh`), `last9-logs`, and `last9-traces`. They sit alongside `last9-query-languages`, `telemetry-optimization`, `coding-agent-otel`, `last9-docs`, and the rest of the Last9 investigation, dashboard, alert, and instrumentation skills.
 
 [![OSS guardrails](https://github.com/last9/ai-toolkit/actions/workflows/oss-guardrails.yml/badge.svg)](https://github.com/last9/ai-toolkit/actions/workflows/oss-guardrails.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
